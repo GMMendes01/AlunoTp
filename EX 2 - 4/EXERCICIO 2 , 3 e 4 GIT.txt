@@ -1,0 +1,30 @@
+2 - 
+https://gitlab.com/openflexure/openflexure-microscope-server
+lingagem: Python
+quem fez: Julian Stirling
+
+3 - 
+omandos Git e Terminal
+a) git init: Cria um novo repositório Git local em uma pasta.
+b) git config --global user.name "turing": Define o nome do autor que aparecerá em todos os seus commits.
+c) git add EXERCICIO.txt: Prepara o arquivo específico para ser incluído no próximo commit.
+d) git add .: Prepara todos os arquivos alterados e novos da pasta atual para o commit.
+e) git commit -m "mensagem": Salva as alterações preparadas no repositório com uma nota explicativa rápida.
+f) git commit: Abre o editor de texto para escrever uma mensagem de commit mais detalhada.
+g) git reset --hard HEAD: Descarta todas as alterações locais e volta os arquivos exatamente ao estado do último commit.
+h) cd Downloads: Entra na pasta "Downloads".
+i) pwd: Exibe o caminho completo do diretório onde você está agora.
+j) cd ..: Sobe um nível na hierarquia de pastas (volta para a pasta anterior).
+k) ls: Lista os arquivos e pastas do diretório atual.
+l) git pull: Baixa as novidades do repositório remoto e as mescla com o seu código local.
+m) git push: Envia seus commits locais para o repositório remoto (servidor).
+n) git clone [url]: Baixa uma cópia completa de um projeto remoto para o seu computador.
+o) git diff: Mostra o que foi alterado nos arquivos, mas que ainda não foi enviado para a Stage Area.
+p) git show: Exibe os detalhes e as mudanças feitas em um commit específico.
+
+
+4 -
+Componentes do Git
+Stage Area & Commit: A Stage Area é uma zona de "rascunho" onde você seleciona o que quer salvar. O Commit é o ato de tirar uma "foto" definitiva dessas alterações, gerando um ponto na história do projeto.
+Local Repository: É o banco de dados que fica na sua própria máquina (dentro da pasta .git), contendo todo o histórico de versões do projeto.
+Remote Repository: É a versão do projeto hospedada em um servidor (como GitHub ou GitLab), permitindo o compartilhamento de código e colaboração com outras pessoas.

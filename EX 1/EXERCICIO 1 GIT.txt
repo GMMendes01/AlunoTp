@@ -1,0 +1,36 @@
+Exercícios Git 
+
+1 - Crie um novo repositório local com um projeto à sua escolha e realize pelo menos dois commits
+neste repositório:
+
+dti@LAB204-28 MINGW64 ~/Downloads/AULA dia 11
+$ git init
+Initialized empty Git repository in C:/Users/dti/Downloads/AULA dia 11/.git/
+
+
+dti@LAB204-28 MINGW64 ~/Downloads/AULA dia 11 (master)
+$ git add index.html
+
+
+dti@LAB204-28 MINGW64 ~/Downloads/AULA dia 11 (master)
+$ git commit -m "ADD HTML"
+[master (root-commit) d652d7a] ADD HTML
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 index.html
+
+dti@LAB204-28 MINGW64 ~/Downloads/AULA dia 11 (master)
+$ git add style.css
+
+
+dti@LAB204-28 MINGW64 ~/Downloads/AULA dia 11 (master)
+$ git commit -m "ADD CSS"
+[master f4f9c7f] ADD CSS
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 style.css
+
+
+
+dti@LAB204-28 MINGW64 ~/Downloads/AULA dia 11 (master)
+$ git log --oneline
+f4f9c7f (HEAD -> master) ADD CSS
+d652d7a ADD HTML
